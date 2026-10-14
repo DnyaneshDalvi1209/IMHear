@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IMHear: Privacy-First Wearable Cognitive Memory Assistant
 
 > *"Remember only what matters."*
@@ -120,3 +121,7 @@ IMHear/
 │   └── benchmark.py            # Latency, RTF, RAM & VRAM profiler
 └── tests/                      # Modular unit tests
 ```
+=======
+# IMHear
+Major project for the final year 
+>>>>>>> 2f3eadd43dde3c680d3daa16a7af71a783b6aaf5
